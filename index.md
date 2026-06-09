@@ -9,4 +9,4 @@ Documentos oficiais do bot Zentry para Discord.
 
 ## Contato
 
-Para dúvidas ou solicitações, entre em contato pelo e-mail informado nos documentos.
+Para dúvidas ou solicitações, entre em contato pelo discord informado nos documentos.
