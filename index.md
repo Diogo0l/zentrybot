@@ -4,7 +4,7 @@ Documentos oficiais do bot Zentry para Discord.
 
 ## Documentos
 
-- [Política de Privacidade](./privacy)
+- [Política de Privacidade](./service)
 - [Termos de Serviço](./terms)
 
 ## Contato
