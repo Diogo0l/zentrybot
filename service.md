@@ -79,9 +79,3 @@ O uso do Zentry também está sujeito à nossa Política de Privacidade, que exp
 ## 10. Alterações nestes Termos
 
 Estes Termos podem ser atualizados a qualquer momento. O uso contínuo do Zentry após alterações significa que você concorda com a versão atualizada.
-
-## 11. Contato
-
-Para dúvidas, solicitações ou suporte, entre em contato:
-
-[seu e-mail de contato]
